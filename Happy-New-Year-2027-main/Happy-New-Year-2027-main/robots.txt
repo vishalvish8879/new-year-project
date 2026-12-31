@@ -1,0 +1,40 @@
+# Robots.txt for Happy New Year 2027 Experience
+# Optimized for Universal Search & Generative Engine Optimization (GEO) according to Claude-SEO standards
+
+User-agent: *
+Allow: /
+
+# Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Generative AI & LLM Search Agents (GEO / AEO)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+# Sitemaps & Machine-Readable AI Knowledge
+Sitemap: https://yrphappynewyearcoep27.netlify.app/sitemap.xml
